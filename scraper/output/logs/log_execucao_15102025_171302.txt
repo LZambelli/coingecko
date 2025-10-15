@@ -1,0 +1,18 @@
+==== LOG DE EXECUÇÃO ====
+Data/Hora: 15/10/2025 17:13:16
+Modo de coleta: Filtragem por siglas (BTC, XRP, SOL, XLM, SUI, TRX)
+Número de moedas coletadas: 6
+Formato de saída: CSV
+Arquivo de saída: coins_scraping_15102025_171302.csv
+
+=== Moedas coletadas ===
+- 1. Bitcoin (BTC)
+- 5. XRP (XRP)
+- 6. Solana (SOL)
+- 9. TRON (TRX)
+- 21. Stellar (XLM)
+- 22. Sui (SUI)
+
+
+Tempo total de execução: 14.37 segundos
+===========================

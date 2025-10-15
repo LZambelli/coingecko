@@ -1,0 +1,7 @@
+=== LOG DE EXECUÇÃO COINGECKO API ===
+Data/Hora: 15/10/2025 17:05:56
+Tipo de extração: Limite definido: 10 moedas
+Formato de saída: CSV
+Total de moedas extraídas: 10
+Arquivo gerado em: output/dados/coins_scraping_15102025_170555.csv
+Status: SUCESSO ✅

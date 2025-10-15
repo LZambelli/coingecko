@@ -1,0 +1,7 @@
+=== LOG DE EXECUÇÃO COINGECKO API ===
+Data/Hora: 15/10/2025 16:56:06
+Tipo de extração: Filtragem por siglas: XLM, SOL, TRX, SHIB
+Formato de saída: XLSX
+Total de moedas extraídas: 4
+Arquivo gerado em: output/dados/coins_scraping_15102025_165603.xlsx
+Status: SUCESSO ✅

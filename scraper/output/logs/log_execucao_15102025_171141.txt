@@ -1,0 +1,17 @@
+==== LOG DE EXECUÇÃO ====
+Data/Hora: 15/10/2025 17:11:54
+Modo de coleta: Número limitado (5)
+Número de moedas coletadas: 5
+Formato de saída: CSV
+Arquivo de saída: coins_scraping_15102025_171141.csv
+
+=== Moedas coletadas ===
+- 1. Bitcoin (BTC)
+- 2. Ethereum (ETH)
+- 3. Tether (USDT)
+- 4. BNB (BNB)
+- 5. XRP (XRP)
+
+
+Tempo total de execução: 12.97 segundos
+===========================
